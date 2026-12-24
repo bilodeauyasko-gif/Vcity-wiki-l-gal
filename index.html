@@ -174,6 +174,10 @@
                 <i data-lucide="file-text" class="w-4 h-4 text-emerald-400/80 shrink-0"></i>
                 <span>Modèles & Déclarations</span>
             </a>
+            <a href="#quiz" class="nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-zinc-300 hover:text-white hover:bg-vc-card/70 border border-transparent hover:border-vc-border/60 transition-colors">
+                <i data-lucide="clipboard-check" class="w-4 h-4 text-emerald-400/80 shrink-0"></i>
+                <span>Quiz Interactif Légal</span>
+            </a>
             <a href="#faq" class="nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-zinc-300 hover:text-white hover:bg-vc-card/70 border border-transparent hover:border-vc-border/60 transition-colors">
                 <i data-lucide="help-circle" class="w-4 h-4 text-emerald-400/80 shrink-0"></i>
                 <span>FAQ & Assistance</span>
@@ -229,6 +233,14 @@
                 <a href="#taxes" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-vc-card hover:bg-vc-cardHover border border-vc-border text-zinc-200 hover:text-vc-mint text-xs font-medium transition-colors whitespace-nowrap">
                     <i data-lucide="calculator" class="w-3.5 h-3.5 text-vc-mint"></i>
                     <span>Simulateur de Taxes</span>
+                </a>
+
+                <!-- Bouton Discord Officiel -->
+                <a href="https://discord.gg/nVFWGV86WD" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#122B20] hover:bg-[#193A2B] border border-vc-bright/50 text-vc-mint hover:text-white text-xs font-semibold transition-colors whitespace-nowrap">
+                    <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                    </svg>
+                    <span>Discord</span>
                 </a>
 
                 <!-- Bouton Copier Modèle -->
@@ -359,10 +371,15 @@
 
             <!-- 2. TAXES HEBDOMADAIRES & FISCALITÉ + SIMULATEUR -->
             <section id="taxes" class="scroll-mt-24 searchable-section">
-                <h2 class="text-lg sm:text-xl font-bold text-white uppercase tracking-wide flex items-center gap-2.5 mb-5">
-                    <span class="w-1.5 h-6 rounded-full bg-vc-bright"></span>
-                    2. Taxes Hebdomadaires &amp; Fiscalité
-                </h2>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                    <h2 class="text-lg sm:text-xl font-bold text-white uppercase tracking-wide flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 rounded-full bg-vc-bright"></span>
+                        2. Taxes Hebdomadaires &amp; Fiscalité
+                    </h2>
+                    <span class="text-xs text-emerald-200/80 bg-vc-card border border-vc-border px-3 py-1 rounded-full">
+                        Temps régulier : <strong class="text-vc-mint">10%</strong> petites entreprises (Unicorn, Bahamas, Taxi…) • <strong class="text-emerald-300">15%</strong> grosses structures (FDO, EMS, Mécano)
+                    </span>
+                </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
                     <!-- Tableau des catégories (7 colonnes) -->
@@ -372,33 +389,45 @@
                                 <thead>
                                     <tr class="bg-vc-bg/70 border-b border-vc-border text-xs uppercase tracking-wider text-emerald-300/80">
                                         <th class="px-5 py-4 font-semibold">Catégorie</th>
-                                        <th class="px-5 py-4 font-semibold">Taux</th>
+                                        <th class="px-5 py-4 font-semibold">Taux (Régulier)</th>
                                         <th class="px-5 py-4 font-semibold">Fréquence</th>
                                         <th class="px-5 py-4 font-semibold">Échéance</th>
                                     </tr>
                                 </thead>
                                 <tbody class="divide-y divide-vc-border/60">
                                     <tr class="hover:bg-vc-cardHover/60 transition-colors">
-                                        <td class="px-5 py-4 font-semibold text-white">Auto-Entrepreneurs</td>
-                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-vc-mint font-bold text-xs border border-emerald-500/30">5%</span></td>
+                                        <td class="px-5 py-4">
+                                            <div class="font-semibold text-white">FDO (Forces de l'Ordre)</div>
+                                            <div class="text-xs text-zinc-400">Grande structure • Référence EMS / FDO</div>
+                                        </td>
+                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 font-bold text-xs border border-emerald-500/35">15%</span></td>
                                         <td class="px-5 py-4 text-zinc-300">Chaque dimanche</td>
                                         <td class="px-5 py-4 text-zinc-400">Avant 23h59</td>
                                     </tr>
                                     <tr class="hover:bg-vc-cardHover/60 transition-colors">
-                                        <td class="px-5 py-4 font-semibold text-white">Commerces &amp; Boutiques</td>
-                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-vc-mint font-bold text-xs border border-emerald-500/30">8%</span></td>
+                                        <td class="px-5 py-4">
+                                            <div class="font-semibold text-white">Mécano</div>
+                                            <div class="text-xs text-zinc-400">Grande structure • Atelier &amp; dépannage</div>
+                                        </td>
+                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 font-bold text-xs border border-emerald-500/35">15%</span></td>
                                         <td class="px-5 py-4 text-zinc-300">Chaque dimanche</td>
                                         <td class="px-5 py-4 text-zinc-400">Avant 23h59</td>
                                     </tr>
                                     <tr class="hover:bg-vc-cardHover/60 transition-colors">
-                                        <td class="px-5 py-4 font-semibold text-white">Entreprises de Services</td>
+                                        <td class="px-5 py-4">
+                                            <div class="font-semibold text-white">Commerce Festif</div>
+                                            <div class="text-xs text-zinc-400">Unicorn, Bahamas, clubs &amp; bars</div>
+                                        </td>
                                         <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-vc-mint font-bold text-xs border border-emerald-500/30">10%</span></td>
                                         <td class="px-5 py-4 text-zinc-300">Chaque dimanche</td>
                                         <td class="px-5 py-4 text-zinc-400">Avant 23h59</td>
                                     </tr>
                                     <tr class="hover:bg-vc-cardHover/60 transition-colors">
-                                        <td class="px-5 py-4 font-semibold text-white">Concessions &amp; Grossistes</td>
-                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-vc-mint font-bold text-xs border border-emerald-500/30">12%</span></td>
+                                        <td class="px-5 py-4">
+                                            <div class="font-semibold text-white">Commerce de farm</div>
+                                            <div class="text-xs text-zinc-400">Taxi, récolte, transformation &amp; livraisons</div>
+                                        </td>
+                                        <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-vc-mint font-bold text-xs border border-emerald-500/30">10%</span></td>
                                         <td class="px-5 py-4 text-zinc-300">Chaque dimanche</td>
                                         <td class="px-5 py-4 text-zinc-400">Avant 23h59</td>
                                     </tr>
@@ -407,7 +436,7 @@
                         </div>
                         <div class="px-5 py-3.5 bg-vc-bg/50 border-t border-vc-border text-xs text-zinc-400 flex items-center gap-2">
                             <i data-lucide="info" class="w-4 h-4 text-vc-mint shrink-0"></i>
-                            <span>Tout retard après dimanche 23h59 entraîne une majoration de 15% et un signalement au dossier.</span>
+                            <span>En temps régulier : 10% pour les petites entreprises (Unicorn, Bahamas, Taxi, etc.) et 15% pour les plus grosses structures (FDO, EMS, Mécano). Retard après dimanche 23h59 = majoration de 15%.</span>
                         </div>
                     </div>
 
@@ -420,18 +449,18 @@
                                 </div>
                                 <h3 class="text-base font-bold text-white">Simulateur de Taxes</h3>
                             </div>
-                            <span id="sim-rate-badge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-vc-bg border border-vc-border text-vc-mint">8%</span>
+                            <span id="sim-rate-badge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-vc-bg border border-vc-border text-vc-mint">15%</span>
                         </div>
 
                         <div class="space-y-4">
                             <!-- Sélecteur de catégorie -->
                             <div>
-                                <label for="sim-category" class="block text-xs font-medium text-emerald-200/80 mb-1.5">Catégorie d'entreprise</label>
+                                <label for="sim-category" class="block text-xs font-medium text-emerald-200/80 mb-1.5">Catégorie d'entreprise (temps régulier)</label>
                                 <select id="sim-category" class="w-full bg-vc-bg border border-vc-border rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-vc-bright transition-colors">
-                                    <option value="0.05">Auto-Entrepreneurs (5%)</option>
-                                    <option value="0.08" selected>Commerces &amp; Boutiques (8%)</option>
-                                    <option value="0.10">Entreprises de Services (10%)</option>
-                                    <option value="0.12">Concessions &amp; Grossistes (12%)</option>
+                                    <option value="0.15" selected>FDO (Forces de l'Ordre) — 15%</option>
+                                    <option value="0.15">Mécano — 15%</option>
+                                    <option value="0.10">Commerce Festif (Unicorn, Bahamas…) — 10%</option>
+                                    <option value="0.10">Commerce de farm (Taxi, récolte…) — 10%</option>
                                 </select>
                             </div>
 
@@ -670,13 +699,13 @@
                     <pre id="declaration-template" class="p-5 text-xs sm:text-sm text-emerald-100/90 font-mono leading-relaxed overflow-x-auto whitespace-pre-wrap">📋 **DÉCLARATION FISCALE HEBDOMADAIRE — VCITY LÉGAL**
 ──────────────────────────────────────────────────
 • **Entreprise :** [Nom de l'entreprise]
-• **Catégorie :** [Auto-Entrepreneur / Commerce / Service / Concession]
+• **Catégorie :** [FDO / Mécano / Commerce Festif / Commerce de farm]
 • **Gérant :** [Prénom Nom RP]
 • **Semaine concernée :** [JJ/MM au JJ/MM]
 
 💰 **DÉTAIL FINANCIER**
 • Chiffre d'affaires hebdomadaire : [Montant] $
-• Taux d'imposition applicable : [5% / 8% / 10% / 12%]
+• Taux d'imposition (temps régulier) : [10% / 15%]
 • Montant des taxes dues : [Montant] $
 
 ✅ **STATUT DU PAIEMENT**
@@ -685,11 +714,69 @@
                 </div>
             </section>
 
-            <!-- 6. FAQ & ASSISTANCE -->
+            <!-- 6. QUIZ INTERACTIF LÉGAL -->
+            <section id="quiz" class="scroll-mt-24 searchable-section">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                    <h2 class="text-lg sm:text-xl font-bold text-white uppercase tracking-wide flex items-center gap-2.5">
+                        <span class="w-1.5 h-6 rounded-full bg-vc-bright"></span>
+                        6. Quiz Interactif Légal
+                    </h2>
+                    <div class="flex items-center gap-3">
+                        <span id="quiz-progress-badge" class="text-xs font-semibold px-3 py-1 rounded-full bg-vc-card border border-vc-border text-vc-mint">Question 1 / 6</span>
+                        <span id="quiz-score-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-vc-bg border border-vc-borderLight text-white">Score : 0</span>
+                    </div>
+                </div>
+
+                <div class="p-5 sm:p-7 rounded-2xl bg-vc-card border border-vc-borderLight shadow-xl searchable-item">
+                    <!-- Vue Question -->
+                    <div id="quiz-question-view" class="space-y-5">
+                        <div class="w-full h-1.5 rounded-full bg-vc-bg overflow-hidden">
+                            <div id="quiz-progress-bar" class="h-full bg-vc-bright transition-all duration-300" style="width: 16.6%;"></div>
+                        </div>
+
+                        <div>
+                            <p id="quiz-theme" class="text-[11px] font-bold uppercase tracking-wider text-vc-mint mb-1.5">Fiscalité</p>
+                            <h3 id="quiz-question-text" class="text-base sm:text-lg font-bold text-white leading-snug"></h3>
+                        </div>
+
+                        <div id="quiz-options" class="grid grid-cols-1 gap-2.5"></div>
+
+                        <div id="quiz-feedback" class="hidden p-4 rounded-xl bg-vc-bg/90 border border-vc-border text-sm leading-relaxed"></div>
+
+                        <div class="flex items-center justify-between pt-2">
+                            <button type="button" onclick="resetQuiz()" class="text-xs text-zinc-400 hover:text-white underline transition-colors">
+                                Réinitialiser le quiz
+                            </button>
+                            <button id="quiz-next-btn" type="button" onclick="nextQuizQuestion()" disabled class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-emerald-600 to-vc-bright text-vc-bg text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+                                <span id="quiz-next-label">Question suivante</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Vue Résultat Final -->
+                    <div id="quiz-result-view" class="hidden text-center py-4 space-y-4">
+                        <div class="w-14 h-14 mx-auto rounded-2xl bg-vc-bright/15 border border-vc-bright/40 text-vc-mint flex items-center justify-center">
+                            <i data-lucide="award" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider font-bold text-vc-mint">Résultat Final</p>
+                            <h3 id="quiz-final-score" class="text-2xl sm:text-3xl font-black text-white mt-1">0 / 6</h3>
+                            <p id="quiz-final-mention" class="text-sm text-zinc-300 mt-2 max-w-xl mx-auto"></p>
+                        </div>
+                        <button type="button" onclick="resetQuiz()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-emerald-600 to-vc-bright hover:from-emerald-500 hover:to-emerald-400 text-vc-bg text-xs font-bold shadow-lg shadow-emerald-900/40 transition-all">
+                            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                            <span>Recommencer</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. FAQ & ASSISTANCE -->
             <section id="faq" class="scroll-mt-24 searchable-section">
                 <h2 class="text-lg sm:text-xl font-bold text-white uppercase tracking-wide flex items-center gap-2.5 mb-5">
                     <span class="w-1.5 h-6 rounded-full bg-vc-bright"></span>
-                    6. FAQ &amp; Assistance
+                    7. FAQ &amp; Assistance
                 </h2>
 
                 <div class="space-y-2.5">
@@ -727,7 +814,11 @@
 
             <!-- PIED DE PAGE -->
             <footer class="pt-6 pb-8 border-t border-vc-border flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
-                <p>© 2026 <strong class="text-emerald-400/90">Vcity Légal</strong> — Wiki Officiel. Tous droits réservés.</p>
+                <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+                    <p>© 2026 <strong class="text-emerald-400/90">Vcity Légal</strong> — Wiki Officiel. Tous droits réservés.</p>
+                    <span class="hidden sm:inline text-vc-border">•</span>
+                    <p class="text-emerald-200/80 font-medium">Conçu et Développé par <strong class="text-vc-mint">Yasko</strong></p>
+                </div>
                 <p>Version 2.4 • Réglementation et barèmes officiels en vigueur</p>
             </footer>
         </main>
@@ -885,6 +976,152 @@
         simSlider.addEventListener('input', () => updateSimulator('slider'));
         simInput.addEventListener('input', () => updateSimulator('input'));
         updateSimulator('init');
+
+        // Quiz Interactif Légal (6 questions QCM)
+        const quizQuestions = [
+            {
+                theme: "Fiscalité • Temps régulier",
+                question: "Quel est le taux de taxe en temps régulier pour les petites entreprises comme Unicorn, Bahamas ou Taxi ?",
+                options: ["5%", "10%", "15%", "20%"],
+                correct: 1,
+                explanation: "En temps régulier, les petites entreprises (Unicorn, Bahamas, Taxi, commerces festifs ou de farm) sont soumises à 10%."
+            },
+            {
+                theme: "Fiscalité • Grosses structures",
+                question: "Quel taux s'applique en temps régulier aux grandes structures comme FDO, EMS et Mécano ?",
+                options: ["8%", "10%", "15%", "25%"],
+                correct: 2,
+                explanation: "Les grosses structures (FDO, EMS, Mécano) sont taxées à 15% en temps régulier."
+            },
+            {
+                theme: "Déclaration",
+                question: "Quelle est l'échéance limite pour déclarer et régler les taxes hebdomadaires ?",
+                options: ["Vendredi à 20h00", "Samedi à 18h00", "Dimanche à 23h59", "Lundi à 12h00"],
+                correct: 2,
+                explanation: "Chaque entreprise doit déclarer son chiffre d'affaires et payer ses taxes au plus tard le dimanche à 23h59."
+            },
+            {
+                theme: "Intégration",
+                question: "Quelle étape suit immédiatement l'Assermentation après l'acceptation d'une candidature ?",
+                options: ["Titularisation", "Prise de Service", "Entretien & Briefing", "Audit fiscal"],
+                correct: 1,
+                explanation: "Après l'Assermentation vient la Prise de Service, suivie de la période d'essai de 7 jours puis de la titularisation."
+            },
+            {
+                theme: "Système de Notation",
+                question: "Quelle note correspond à un dossier avec retards répétés, avertissement et audit requis ?",
+                options: ["Note A+", "Note B", "Note C", "Note D"],
+                correct: 2,
+                explanation: "La note C (« À surveiller ») signale des retards répétés avec avertissement et audit requis ; la note D entraîne suspension d'activité."
+            },
+            {
+                theme: "Règlement de Base",
+                question: "Que prévoit le règlement concernant le secret professionnel et la neutralité ?",
+                options: [
+                    "Partager les dossiers clients sur les réseaux publics",
+                    "Protéger la confidentialité des données et refuser tout favoritisme",
+                    "Favoriser les entreprises partenaires lors des contrôles",
+                    "Ignorer les factures pour les petits montants"
+                ],
+                correct: 1,
+                explanation: "Le secret professionnel interdit toute fuite d'informations confidentielles et la neutralité impose l'impartialité."
+            }
+        ];
+
+        let quizIndex = 0;
+        let quizScore = 0;
+        let quizAnswered = false;
+
+        function renderQuizQuestion() {
+            const q = quizQuestions[quizIndex];
+            document.getElementById('quiz-question-view').classList.remove('hidden');
+            document.getElementById('quiz-result-view').classList.add('hidden');
+
+            document.getElementById('quiz-progress-badge').textContent = `Question ${quizIndex + 1} / ${quizQuestions.length}`;
+            document.getElementById('quiz-score-badge').textContent = `Score : ${quizScore}`;
+            document.getElementById('quiz-progress-bar').style.width = `${((quizIndex + 1) / quizQuestions.length) * 100}%`;
+            document.getElementById('quiz-theme').textContent = q.theme;
+            document.getElementById('quiz-question-text').textContent = q.question;
+
+            const feedback = document.getElementById('quiz-feedback');
+            feedback.classList.add('hidden');
+            feedback.innerHTML = '';
+
+            const nextBtn = document.getElementById('quiz-next-btn');
+            nextBtn.disabled = true;
+            document.getElementById('quiz-next-label').textContent = quizIndex === quizQuestions.length - 1 ? 'Voir mon score' : 'Question suivante';
+
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+            quizAnswered = false;
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'w-full text-left px-4 py-3 rounded-xl bg-vc-bg border border-vc-border text-sm text-zinc-200 hover:border-vc-bright hover:bg-vc-cardHover transition-all flex items-center justify-between gap-3';
+                btn.innerHTML = `<span><strong class="text-vc-mint mr-2">${String.fromCharCode(65 + idx)}.</strong>${opt}</span>`;
+                btn.addEventListener('click', () => answerQuiz(idx, btn));
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function answerQuiz(selectedIdx, clickedBtn) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+
+            const q = quizQuestions[quizIndex];
+            const buttons = document.querySelectorAll('#quiz-options button');
+            const feedback = document.getElementById('quiz-feedback');
+            const isCorrect = selectedIdx === q.correct;
+
+            if (isCorrect) quizScore++;
+            document.getElementById('quiz-score-badge').textContent = `Score : ${quizScore}`;
+
+            buttons.forEach((btn, idx) => {
+                btn.disabled = true;
+                if (idx === q.correct) {
+                    btn.classList.add('border-vc-bright', 'bg-emerald-500/15', 'text-white');
+                } else if (idx === selectedIdx && !isCorrect) {
+                    btn.classList.add('border-rose-500/60', 'bg-rose-500/15', 'text-rose-200');
+                }
+            });
+
+            feedback.classList.remove('hidden');
+            feedback.className = `p-4 rounded-xl border text-sm leading-relaxed ${isCorrect ? 'bg-emerald-950/50 border-vc-bright/50 text-emerald-100' : 'bg-rose-950/40 border-rose-500/50 text-rose-100'}`;
+            feedback.innerHTML = `<strong class="block mb-1">${isCorrect ? 'Bonne réponse !' : 'Réponse incorrecte.'}</strong>${q.explanation}`;
+
+            document.getElementById('quiz-next-btn').disabled = false;
+        }
+
+        function nextQuizQuestion() {
+            if (quizIndex < quizQuestions.length - 1) {
+                quizIndex++;
+                renderQuizQuestion();
+            } else {
+                document.getElementById('quiz-question-view').classList.add('hidden');
+                document.getElementById('quiz-result-view').classList.remove('hidden');
+                document.getElementById('quiz-final-score').textContent = `${quizScore} / ${quizQuestions.length}`;
+
+                let mention = 'À revoir : relisez les sections Taxes et Règlement de Base avant votre prochain contrôle.';
+                if (quizScore === quizQuestions.length) {
+                    mention = 'Mention A+ (Excellence) : maîtrise parfaite du pôle Légal Vcity !';
+                } else if (quizScore >= 4) {
+                    mention = 'Mention A (Très Satisfaisant) : très bonne connaissance des règles fiscales et légales.';
+                } else if (quizScore >= 2) {
+                    mention = 'Mention B (Conforme) : bases acquises, quelques détails à consolider.';
+                }
+                document.getElementById('quiz-final-mention').textContent = mention;
+            }
+        }
+
+        function resetQuiz() {
+            quizIndex = 0;
+            quizScore = 0;
+            quizAnswered = false;
+            renderQuizQuestion();
+        }
+
+        renderQuizQuestion();
 
         // Accordéons
         function toggleAccordion(btn) {
